@@ -1,6 +1,186 @@
 {
-  "lastUpdate": "2026-12-31T05:36:14.983155Z",
+  "lastUpdate": "2026-12-31T19:39:11.076691Z",
   "jobs": [
+    {
+      "company": "Palo Alto Networks",
+      "title": "Enterprise Identity Account Manager - Idira",
+      "location": "Polska, Poland",
+      "locationType": "onsite",
+      "type": "iam",
+      "level": "lead",
+      "clearance": "none",
+      "visaSponsorship": "unknown",
+      "workAuthRequired": false,
+      "locationRestrictions": [],
+      "posted": "2026-12-31T18:57:36Z",
+      "url": "https://www.adzuna.pl/details/6026715422?utm_medium=api&utm_source=b0e6829d",
+      "description": "Our Mission At Palo Alto Networks®, we’re united by a shared mission—to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you’re ready to do the most meaningful work of your career alongside people who are just as passionate as you are, you’re in the right place. Who We Are In order to be the cybersecurity partner of choice, we …"
+    },
+    {
+      "company": "Link Group",
+      "title": "PAM Engineer (CyberArk)",
+      "location": "Warszawa, mazowieckie, Poland",
+      "locationType": "onsite",
+      "type": "iam",
+      "level": "mid",
+      "clearance": "none",
+      "visaSponsorship": "unknown",
+      "workAuthRequired": false,
+      "locationRestrictions": [],
+      "posted": "2026-12-31T16:27:59Z",
+      "url": "https://www.adzuna.pl/details/6026597961?utm_medium=api&utm_source=b0e6829d",
+      "description": "About the Role For our client, a leading international pharmaceutical group, we are looking for an experienced PAM (Privileged Access Management) Specialist / Architect to assess, harden, and optimize privileged access management capabilities across the organization. The role initially focuses on the existing CyberArk environment, with a broader scope covering the evaluation of alternative PAM solutions and supporting a potential migration to a new platform. Key Responsibilities Assess, harden,…"
+    },
+    {
+      "company": "Ademicon Administradora De Consórcios S/A",
+      "title": "Analista de Cloud Security SR",
+      "location": "Rebouças, Curitiba, Brazil",
+      "locationType": "onsite",
+      "type": "security",
+      "level": "mid",
+      "clearance": "none",
+      "visaSponsorship": "unknown",
+      "workAuthRequired": false,
+      "locationRestrictions": [],
+      "posted": "2026-12-31T14:49:54Z",
+      "url": "https://www.adzuna.com.br/details/6026711452?utm_medium=api&utm_source=b0e6829d",
+      "description": "Descrição da vaga RESPONSABILIDADES Gerir a postura de segurança da AWS: identificar e priorizar más configurações, riscos de exposição e excesso de permissões Fazer a gestão de vulnerabilidades em cloud, containers e aplicações, priorizando por risco e acompanhando as correções com os squads Definir e manter guardrails e baselines de segurança para a AWS (IAM, rede, criptografia, logging, SCPs) Revisar o código Terraform quanto à segurança e garantir que os padrões sejam aplicados via IaC Inte…"
+    },
+    {
+      "company": "Rockstar Recruiting AG",
+      "title": "Sales Manager IT Security",
+      "location": "Zürich, Switzerland",
+      "locationType": "onsite",
+      "type": "security",
+      "level": "lead",
+      "clearance": "none",
+      "visaSponsorship": "unknown",
+      "workAuthRequired": false,
+      "locationRestrictions": [],
+      "posted": "2026-12-31T14:38:40Z",
+      "url": "https://www.adzuna.ch/details/6026568121?utm_medium=api&utm_source=b0e6829d",
+      "description": "Salary: CHF 130'000 - 150'000 per year Requirements: Mind. 3 - 4 Jahre Erfahrung im B2B-Vertrieb Fundierte Kenntnisse im IT Security Bereich, idealerweise im IAM oder vergleichbar Beratungs - und Präsentationsstärke um Kunden auf Management und IT Ebene zu überzeugen Erfahrung im Account Management und der Entwicklung von Verkaufschancen Ausgeprägte Kommunikationsfähigkeit Fliessende Deutschkenntnisse (C1 oder Muttersprache) Responsibilities: Aktive Neukundenakquise im Schweizer Markt und Ausba…"
+    },
+    {
+      "company": "Innovation Process Technology AG",
+      "title": "Frontend Engineer im IT-Consulting",
+      "location": "Zürich, Switzerland",
+      "locationType": "onsite",
+      "type": "security",
+      "level": "mid",
+      "clearance": "none",
+      "visaSponsorship": "unknown",
+      "workAuthRequired": false,
+      "locationRestrictions": [],
+      "posted": "2026-12-31T14:38:39Z",
+      "url": "https://www.adzuna.ch/details/6026567949?utm_medium=api&utm_source=b0e6829d",
+      "description": "Salary: CHF 90'000 - 105'000 per year Requirements: Erfolgreich abgeschlossenes Studium in Informatik oder Wirtschaftsinformatik Erste Erfahrung im Software Engineering in einem komplexen IT-Umfeld (mind. 1 Jahr, auch Teilzeit möglich) Leidenschaft für innovative Technologien und Themen wie Cloud Computing und User Experience Teamplayer und gute kommunikative Fähigkeiten Professionelles Auftreten und fliessende Deutsch- und Englischkenntnisse Responsibilities: Du arbeitest in einem 3-5-köpfigen…"
+    },
+    {
+      "company": "Innovation Process Technology AG",
+      "title": "Senior Azure Engineer im IT-Consulting",
+      "location": "Zürich, Switzerland",
+      "locationType": "onsite",
+      "type": "security",
+      "level": "senior",
+      "clearance": "none",
+      "visaSponsorship": "unknown",
+      "workAuthRequired": false,
+      "locationRestrictions": [],
+      "posted": "2026-12-31T14:38:39Z",
+      "url": "https://www.adzuna.ch/details/6026567931?utm_medium=api&utm_source=b0e6829d",
+      "description": "Salary: CHF 125'000 - 140'000 per year Requirements: Das bringst du mit Abgeschlossenes Studium (Informatik, Wirtschaftsinformatik, Mathematik, Elektrotechnik, Physik o.ä.) 2-3 Jahre Erfahrung im Azure Engineering Leidenschaft an innovativen Technologien, Methoden und Themen wie Cloud, DevOps, Security, IaC und Container Offenheit für andere Cloud-Technologien wie AWS oder GCP Teamplayer und gute kommunikative Fähigkeiten Professionelles Auftreten und fliessende Deutsch- und Englischkenntnisse …"
+    },
+    {
+      "company": "ICON Solutions do Brasil",
+      "title": "Engenheiro de Dados GCP Pleno/Sênior (Remoto)",
+      "location": "Brasil, Brazil",
+      "locationType": "onsite",
+      "type": "security",
+      "level": "mid",
+      "clearance": "none",
+      "visaSponsorship": "unknown",
+      "workAuthRequired": false,
+      "locationRestrictions": [],
+      "posted": "2026-12-31T14:12:41Z",
+      "url": "https://www.adzuna.com.br/details/6026667282?utm_medium=api&utm_source=b0e6829d",
+      "description": "Engenheiro de Dados GCP Pleno/Sênior (Remoto) Você conhece a Icon? Apaixonados por pessoas e especialistas em tecnologia. Nosso trabalho é encontrar talentos e soluções sob medida para os nossos clientes. Vem encontrar o seu projeto ideal conosco e participar da comunidade ICON! Sobre a Vaga Código da vaga: A70327235986 Modelo de contratação: PJ Estamos em busca de um(a) Data Engineer para atuar em projetos estratégicos de dados, sendo responsável pelo desenvolvimento, implementação e sustentaç…"
+    },
+    {
+      "company": "Network International",
+      "title": "Snr Information Security Officer",
+      "location": "South Africa",
+      "locationType": "onsite",
+      "type": "security",
+      "level": "mid",
+      "clearance": "none",
+      "visaSponsorship": "unknown",
+      "workAuthRequired": false,
+      "locationRestrictions": [],
+      "posted": "2026-12-31T12:35:31Z",
+      "url": "https://www.adzuna.co.za/details/6026364775?utm_medium=api&utm_source=b0e6829d",
+      "description": "Description About Us: Network International is the largest Financial Technology company in Middle East and Africa. Payments is our core business where we provide services in more than 50 countries – UAE, Jordan, South Africa, Egypt are some of our key markets. Apart from payments, we provide services on Data and Insights, Lending, Insurance, Risk Solutions, etc. Our core customers are businesses at every scale and segment, though recently we are growing in direct-to-consumer card segment as wel…"
+    },
+    {
+      "company": "ODYSSEY LOGISTICS SP Z O O",
+      "title": "Senior Cybersecurity Engineer",
+      "location": "Gdańsk, Trójmiasto, Poland",
+      "locationType": "onsite",
+      "type": "security",
+      "level": "senior",
+      "clearance": "none",
+      "visaSponsorship": "unknown",
+      "workAuthRequired": false,
+      "locationRestrictions": [],
+      "posted": "2026-12-31T11:51:52Z",
+      "url": "https://www.adzuna.pl/details/6026391312?utm_medium=api&utm_source=b0e6829d",
+      "description": "Senior Cybersecurity Engineer Miejsce pracy: Gdańsk Technologies we use Expected Anti-malware Web Authentification Penetration tests Patch management Vulnerability management Azure Exchange Office 365 AWS About the project Senior Cybersecurity Engineer will participate as an individual contributor within the Cybersecurity Operations team. Working most closely with Cybersecurity and IT Operations staff, but aiding in initiatives across Technology, the successful candidate will be a subject matte…"
+    },
+    {
+      "company": "Compliance Holdings Latin American",
+      "title": "Senior Site Reliability Engineer",
+      "location": "México, Mexico",
+      "locationType": "onsite",
+      "type": "security",
+      "level": "senior",
+      "clearance": "none",
+      "visaSponsorship": "unknown",
+      "workAuthRequired": false,
+      "locationRestrictions": [],
+      "posted": "2026-12-31T11:01:43Z",
+      "url": "https://www.adzuna.com.mx/details/6026653654?utm_medium=api&utm_source=b0e6829d",
+      "description": "Diligent is the AI leader in governance, risk and compliance (GRC) SaaS solutions, helping more than 1 million users and 700,000 board members to clarify risk and elevate governance. The Diligent One Platform gives practitioners, the C-Suite and the board a consolidated view of their entire GRC practice so they can more effectively manage risk, build greater resilience and make better decisions, faster. At Diligent, we're building the future with people who think boldly and move fast. Whether y…"
+    },
+    {
+      "company": "Linkedin Company",
+      "title": "Red Team Engagement Manager, Information Security",
+      "location": "Brasilia, Distrito Federal, Brazil",
+      "locationType": "onsite",
+      "type": "security",
+      "level": "lead",
+      "clearance": "none",
+      "visaSponsorship": "unknown",
+      "workAuthRequired": false,
+      "locationRestrictions": [],
+      "posted": "2026-12-31T09:58:25Z",
+      "url": "https://www.adzuna.com.br/details/6026507332?utm_medium=api&utm_source=b0e6829d",
+      "description": "Be the one building AI-powered experiences where they matter most. At Genesys, we help organizations create better customer experiences through AI-powered experience orchestration. Our platform connects people, systems, data and AI to help organizations deliver more personalized service, improve operational efficiency and build stronger customer relationships. Help build, support and operate technology used by more than 8,000 organizations in over 100 countries- moving AI from possibility to pr…"
+    },
+    {
+      "company": "Geodis",
+      "title": "Group AI Cyber Risk Manager H/F",
+      "location": "Hauts-de-Seine, Ile-de-France, France",
+      "locationType": "onsite",
+      "type": "security",
+      "level": "lead",
+      "clearance": "none",
+      "visaSponsorship": "unknown",
+      "workAuthRequired": false,
+      "locationRestrictions": [],
+      "posted": "2026-12-31T08:16:23Z",
+      "url": "https://www.adzuna.fr/details/6026236870?utm_medium=api&utm_source=b0e6829d",
+      "description": "Description du poste Type de contrat CDI-Temps plein Fonction Fonctions Supports - Digital & Technologie Intitulé du poste Group AI Cyber Risk Manager H/F Description de la mission Dans un contexte d'accélération de l'adoption de l'intelligence artificielle, GEODIS souhaite renforcer sa capacité à identifier, évaluer et maîtriser les risques de cybersécurité associés aux nouvelles technologies d'IA. Le/La Group AI Cyber Risk Manager aura pour mission de définir, déployer et piloter le dispositi…"
+    },
     {
       "company": "Unknown Company",
       "title": "DevOps Engineer",
@@ -182,21 +362,6 @@
       "description": "Description Entra nel nostro mondo. Trasforma insieme a noi. Security Senior Manager ️️\"Guidare la trasformazione sicura delle aziende attraverso la visione, la competenza e l’influenza. È il mio mestiere!\" Se ti rivedi in questa descrizione, continua a leggere per scoprire chi siamo e quali opportunità possiamo offrirti! Hai già sentito parlare di BIP CyberSec? È il Centro di Eccelenza di BIP Group specializzato in servizi e soluzioni per il contrasto delle minacce provenienti dal cyber space.…"
     },
     {
-      "company": "Geodis",
-      "title": "Group AI Cyber Risk Manager H/F",
-      "location": "France",
-      "locationType": "onsite",
-      "type": "security",
-      "level": "lead",
-      "clearance": "none",
-      "visaSponsorship": "unknown",
-      "workAuthRequired": false,
-      "locationRestrictions": [],
-      "posted": "2026-12-30T18:08:22Z",
-      "url": "https://www.adzuna.fr/details/6025801440?utm_medium=api&utm_source=b0e6829d",
-      "description": "Informations générales Entité de rattachement GEODIS est un leader mondial du transport et de la logistique, reconnu pour son expertise sur l'ensemble de la supply chain. Partenaire de croissance de ses clients, GEODIS intervient sur cinq métiers : l'optimisation de la chaîne d'approvisionnement, le Freight Forwarding, la logistique contractuelle, la distribution & l'express et le transport routier. Avec un réseau mondial couvrant près de 166 pays et plus de 49 720 collaborateurs, GEODIS se cla…"
-    },
-    {
       "company": "DataArt",
       "title": "Cloud Security Engineer",
       "location": "Warszawa, mazowieckie, Poland",
@@ -255,21 +420,6 @@
       "posted": "2026-12-30T12:36:03Z",
       "url": "https://www.adzuna.co.za/details/6025459097?utm_medium=api&utm_source=b0e6829d",
       "description": "Reference: JHB005294-DH-1 Company: Boardroom Appointments Employment Type: Permanent Division: IT and Technology Recruitment Remuneration: Market-related basic salary and commission Purpose of the Position To specialise in the recruitment of highly skilled IT and technology professionals across permanent and contract positions, providing clients with access to scarce and niche technical talent. The successful individual must have a genuine interest in technology and the ability to understand co…"
-    },
-    {
-      "company": "Dxc Technology",
-      "title": "Iam Security Specialist: Access, Mfa & Governance - €48.000 A Year",
-      "location": "Castano Primo, Provincia di Milano, Italy",
-      "locationType": "onsite",
-      "type": "iam",
-      "level": "mid",
-      "clearance": "none",
-      "visaSponsorship": "unknown",
-      "workAuthRequired": false,
-      "locationRestrictions": [],
-      "posted": "2026-12-30T08:23:55Z",
-      "url": "https://www.adzuna.it/details/6025232791?utm_medium=api&utm_source=b0e6829d",
-      "description": "DXC Technology seeks an IAM Security Specialist in Turbigo to design and implement IAM systems, define requirements, and manage access, MFA, and governance. Requires a degree and 3 years of experience."
     },
     {
       "company": "Sequoia Connect",
@@ -662,21 +812,6 @@
       "description": "Description A major South African poultry producer that breeds, raises, processes, and sells chicken products along with animal feed is seeking a IT Executive who will hold overall accountability for the reliable operation, effective governance, resilience, and security of the organisation's IT environment. Responsibilities: Service Reliability: Own the availability, reliability, and performance of business applications, infrastructure, networks, cloud, and end-user services. Strategy and Autom…"
     },
     {
-      "company": "Alberta Health Services",
-      "title": "Senior IAM Cybersecurity Architect",
-      "location": "Canada",
-      "locationType": "onsite",
-      "type": "iam",
-      "level": "senior",
-      "clearance": "none",
-      "visaSponsorship": "unknown",
-      "workAuthRequired": false,
-      "locationRestrictions": [],
-      "posted": "2026-12-27T05:49:44Z",
-      "url": "https://www.adzuna.ca/details/6022666718?utm_medium=api&utm_source=b0e6829d",
-      "description": "Your Opportunity: Health Shared Services (HSS)-Technology Services has an exciting opportunity for a highly skilled Senior Identity & Access Management (IAM) Cybersecurity Architect to join the Technology Architecture & Solutions (TAS) team. The Senior IAM Cybersecurity Architect will play a key role in strengthening the organization's identity security architecture & cybersecurity posture. This position will provide architectural leadership in protecting enterprise identity services, directori…"
-    },
-    {
       "company": "Network Finance",
       "title": "Multi-Cloud DevOps Engineer — AWS, GCP & Kubernetes",
       "location": "Randburg, West Johannesburg, South Africa",
@@ -688,7 +823,7 @@
       "workAuthRequired": false,
       "locationRestrictions": [],
       "posted": "2026-12-27T01:21:57Z",
-      "url": "https://www.adzuna.co.za/land/ad/6022233893?se=3IaqE9wE8hGNgcpXESgjaQ&utm_medium=api&utm_source=b0e6829d&v=32091397DCC898480404317E1892856F501E9702",
+      "url": "https://www.adzuna.co.za/land/ad/6022233893?se=3KU01lEF8hGNgcpXESgjaQ&utm_medium=api&utm_source=b0e6829d&v=32091397DCC898480404317E1892856F501E9702",
       "description": "Network Finance is seeking a DevOps engineer in Gauteng, Randburg. The role calls for strong experience designing, deploying and maintaining cloud infrastructure across AWS and Google Cloud Platform, with Infrastructure as Code using Terraform and the development and maintenance of CI/CD pipelines. Candidates should bring hands-on Docker and Kubernetes experience, Linux administration, scripting and automation, and knowledge of cloud networking, security, IAM, monitoring and logging. J-18808-Lj…"
     },
     {
@@ -703,7 +838,7 @@
       "workAuthRequired": false,
       "locationRestrictions": [],
       "posted": "2026-12-27T01:21:21Z",
-      "url": "https://www.adzuna.co.za/land/ad/6022231186?se=3IaqE9wE8hGNgcpXESgjaQ&utm_medium=api&utm_source=b0e6829d&v=EF77B7262EF2A707D28865387087EEB4B573A7B1",
+      "url": "https://www.adzuna.co.za/land/ad/6022231186?se=3KU01lEF8hGNgcpXESgjaQ&utm_medium=api&utm_source=b0e6829d&v=EF77B7262EF2A707D28865387087EEB4B573A7B1",
       "description": "Alignerr is seeking an Identity & Access Management (IAM) Analyst to apply practical security expertise to AI training. The role involves assessing identity risks, access-control failures and enterprise security architecture while helping leading research labs improve how AI systems reason about security. You will analyze IAM and SSO scenarios, evaluate permissions and zero-trust models, generate training data and provide structured feedback. J-18808-Ljbffr"
     },
     {
@@ -718,7 +853,7 @@
       "workAuthRequired": false,
       "locationRestrictions": [],
       "posted": "2026-12-27T01:21:15Z",
-      "url": "https://www.adzuna.co.za/land/ad/6022230792?se=3IaqE9wE8hGNgcpXESgjaQ&utm_medium=api&utm_source=b0e6829d&v=B9D8900FB540018E4BF778632A0AE35EAB51ECD9",
+      "url": "https://www.adzuna.co.za/land/ad/6022230792?se=3KU01lEF8hGNgcpXESgjaQ&utm_medium=api&utm_source=b0e6829d&v=B9D8900FB540018E4BF778632A0AE35EAB51ECD9",
       "description": "Lemongrass Consulting is hiring an Information Security Manager for a 100% remote position based in South Africa. The role owns the creation and ongoing management of the Lemongrass Security Framework, embedding security across cloud, IAM, operations, data, AI, SAP on Cloud, and product development. You will lead policies, compliance assessments, audits, client-facing risk advice, and cross-functional security work, while promoting awareness and automation. J-18808-Ljbffr"
     },
     {
@@ -733,7 +868,7 @@
       "workAuthRequired": false,
       "locationRestrictions": [],
       "posted": "2026-12-27T01:20:41Z",
-      "url": "https://www.adzuna.co.za/land/ad/6022227119?se=3IaqE9wE8hGNgcpXESgjaQ&utm_medium=api&utm_source=b0e6829d&v=0F630DF6D9A63C58256AEB25571904CCE71C2845",
+      "url": "https://www.adzuna.co.za/land/ad/6022227119?se=3KU01lEF8hGNgcpXESgjaQ&utm_medium=api&utm_source=b0e6829d&v=0F630DF6D9A63C58256AEB25571904CCE71C2845",
       "description": "Mr D , a division of the Takealot Group, South Africa’s leading online retailer, is looking for a highly talented Senior Cloud Security Engineer to join the PACE (Platform and Cloud Enablement) team based in South Africa. We are a young, dynamic, hyper-growth company looking for smart, creative, hard-working people with integrity to join us. Think you’ve been challenged before? Think again! Scale: 4 million happy shoppers shop online on takealot.com. Show them what you can do. Learn: We work wi…"
     },
     {
@@ -748,7 +883,7 @@
       "workAuthRequired": false,
       "locationRestrictions": [],
       "posted": "2026-12-27T01:20:27Z",
-      "url": "https://www.adzuna.co.za/land/ad/6022226152?se=3IaqE9wE8hGNgcpXESgjaQ&utm_medium=api&utm_source=b0e6829d&v=856ACDF106769459552F8C21841B7EFEBBBE12D1",
+      "url": "https://www.adzuna.co.za/land/ad/6022226152?se=3KU01lEF8hGNgcpXESgjaQ&utm_medium=api&utm_source=b0e6829d&v=856ACDF106769459552F8C21841B7EFEBBBE12D1",
       "description": "Network & Infrastructure Security Analyst (AI Training) About The Role We partner with the world's leading AI research teams and labs to build and train cutting-edge AI models. Now, we're looking for hands-on infrastructure security professionals to bring real-world expertise to the next generation of AI-driven security systems. Your knowledge of how enterprise networks fail, how attacks unfold, and how security controls succeed or break down will directly shape how AI understands and reasons a…"
     },
     {
@@ -763,7 +898,7 @@
       "workAuthRequired": false,
       "locationRestrictions": [],
       "posted": "2026-12-27T01:20:08Z",
-      "url": "https://www.adzuna.co.za/land/ad/6022224635?se=3IaqE9wE8hGNgcpXESgjaQ&utm_medium=api&utm_source=b0e6829d&v=CC6B5A6AC3801FBA95C69C805174A45B6578A663",
+      "url": "https://www.adzuna.co.za/land/ad/6022224635?se=3KU01lEF8hGNgcpXESgjaQ&utm_medium=api&utm_source=b0e6829d&v=CC6B5A6AC3801FBA95C69C805174A45B6578A663",
       "description": "Mr D ,a division of the Takealot Group, South Africa’s leading online retailer, is looking for a highly talented Senior Cloud Security Engineer to join the PACE (Platform and Cloud Enablement) team based in South Africa. We are a young, dynamic, hyper-growth company looking for smart, creative, hard-working people with integrity to join us. Think you’ve been challenged before? Think again! Scale : 4 million happy shoppers shop online on takealot.com. Show them what you can do. Learn : We work w…"
     },
     {
@@ -917,21 +1052,6 @@
       "description": "DevOps Engineer (AWS) Miejsce pracy: Warszawa Technologies we use Expected Terraform GitLab CI GitHub Actions Jenkins Docker Kubernetes Bash Python Optional Helm ArgoCD Ansible Microsoft Azure Google Cloud Platform About the project Our client is a German company running its platforms on Amazon Web Services. They are looking for a German-speaking DevOps Engineer who will work remotely from Poland. You will build and automate AWS infrastructure with Terraform, maintain CI/CD pipelines and run co…"
     },
     {
-      "company": "Palo Alto Networks",
-      "title": "Major Identity Account Manager - Idira - FSI (Poland)",
-      "location": "Warszawa, mazowieckie, Poland",
-      "locationType": "onsite",
-      "type": "iam",
-      "level": "lead",
-      "clearance": "none",
-      "visaSponsorship": "unknown",
-      "workAuthRequired": false,
-      "locationRestrictions": [],
-      "posted": "2026-12-25T08:19:45Z",
-      "url": "https://www.adzuna.pl/details/6020543285?utm_medium=api&utm_source=b0e6829d",
-      "description": "Our Mission At Palo Alto Networks®, we're united by a shared mission-to protect our digital way of life. We thrive at the intersection of innovation and impact, solving real-world problems with cutting-edge technology and bold thinking. Here, everyone has a voice, and every idea counts. If you're ready to do the most meaningful work of your career alongside people who are just as passionate as you are, you're in the right place. Who We Are In order to be the cybersecurity partner of choice, we …"
-    },
-    {
       "company": "Driessen",
       "title": "Azure Cloud Engineer",
       "location": "Helmond, Noord-Brabant, Netherlands",
@@ -1052,21 +1172,6 @@
       "description": "Description Fime is a globally recognised international player providing deep expertise across digital payments, mobility services, and digital identity. We work with leading organisations worldwide to solve complex challenges, identify emerging opportunities, and future-proof their strategies. Our team of 900 experts operates in over 20 locations around the globe, delivering solutions that support millions of transactions every day, across global markets. What sets us apart is our values: we a…"
     },
     {
-      "company": "emagine Polska",
-      "title": "Solution Architect",
-      "location": "Warszawa, mazowieckie, Poland",
-      "locationType": "hybrid",
-      "type": "architect",
-      "level": "mid",
-      "clearance": "none",
-      "visaSponsorship": "unknown",
-      "workAuthRequired": false,
-      "locationRestrictions": [],
-      "posted": "2026-12-24T16:27:14Z",
-      "url": "https://www.adzuna.pl/details/6020003394?utm_medium=api&utm_source=b0e6829d",
-      "description": "Solution Architect | Warsaw | Hybrid | B2B We are looking for an experienced Solution Architect to join a large-scale enterprise transformation and migration programme. Location: Warsaw, Poland Working model: Hybrid – 3 days per week on-site in Warsaw Contract: B2B Start: ASAP Rate: up to 185 PLN/h The role will focus on designing secure, scalable and operationally viable end-to-end solutions across complex hybrid and multi-cloud environments. You will work closely with infrastructure, cloud, s…"
-    },
-    {
       "company": "Dacomat srl",
       "title": "Infrastructure & Cloud Solution Architect Azure",
       "location": "Roma, Provincia di Roma, Italy",
@@ -1080,51 +1185,6 @@
       "posted": "2026-12-24T15:02:10Z",
       "url": "https://www.adzuna.it/details/6019968054?utm_medium=api&utm_source=b0e6829d",
       "description": "Dacomat ricerca, per un importante cliente del settore Government & Defense, un/una Infrastructure & Cloud Solution Architect senior. Il ruolo guida la progettazione di infrastrutture enterprise e di progetti complessi di migrazione verso Azure, con elevata autonomia e rapporti diretti con clienti e fornitori. Attività Progettazione di architetture Azure IaaS/PaaS e Azure Landing Zone Disegno del networking (VNet, VPN, ExpressRoute), di identità e IAM (Entra ID) e della security Assessment infr…"
-    },
-    {
-      "company": "Inventage AG",
-      "title": "Senior Keycloak Berater",
-      "location": "Zürich, Switzerland",
-      "locationType": "onsite",
-      "type": "security",
-      "level": "senior",
-      "clearance": "none",
-      "visaSponsorship": "unknown",
-      "workAuthRequired": false,
-      "locationRestrictions": [],
-      "posted": "2026-12-24T14:35:18Z",
-      "url": "https://www.adzuna.ch/details/6019949205?utm_medium=api&utm_source=b0e6829d",
-      "description": "Salary: CHF 110'000 - 135'000 per year Requirements: * Du hast einen Hochschulabschluss (Master oder Bachelor) in Informatik (ETH / Uni / FH) oder vergleichbar * Du sprichst fliessend Deutsch und kannst dich schriftlich klar in Deutsch ausdrücken * Du bringst fundierte, mehrjährige Projekterfahrungen mit Keycloak mit * Du bringst grosses Know-How im Bereich IAM, Java, Web Security mit und kennst auch die relevanten Standards dazu * Du hast ein sicheres Auftreten und Freude am Kundenkontakt Resp…"
-    },
-    {
-      "company": "Rockstar Recruiting AG",
-      "title": "Sales Manager IT Security",
-      "location": "Zürich, Switzerland",
-      "locationType": "onsite",
-      "type": "security",
-      "level": "lead",
-      "clearance": "none",
-      "visaSponsorship": "unknown",
-      "workAuthRequired": false,
-      "locationRestrictions": [],
-      "posted": "2026-12-24T14:35:18Z",
-      "url": "https://www.adzuna.ch/details/6019949173?utm_medium=api&utm_source=b0e6829d",
-      "description": "Salary: CHF 130'000 - 150'000 per year Requirements: Mind. 3 - 4 Jahre Erfahrung im B2B-Vertrieb Fundierte Kenntnisse im IT Security Bereich, idealerweise im IAM oder vergleichbar Beratungs - und Präsentationsstärke um Kunden auf Management und IT Ebene zu überzeugen Erfahrung im Account Management und der Entwicklung von Verkaufschancen Ausgeprägte Kommunikationsfähigkeit Fliessende Deutschkenntnisse (C1 oder Muttersprache) Responsibilities: Aktive Neukundenakquise im Schweizer Markt und Ausba…"
-    },
-    {
-      "company": "Innovation Process Technology AG",
-      "title": "Cloud Engineer im IT-Consulting",
-      "location": "Bern, Bern-Mittelland, Switzerland",
-      "locationType": "onsite",
-      "type": "security",
-      "level": "mid",
-      "clearance": "none",
-      "visaSponsorship": "unknown",
-      "workAuthRequired": false,
-      "locationRestrictions": [],
-      "posted": "2026-12-24T14:35:17Z",
-      "url": "https://www.adzuna.ch/details/6019949059?utm_medium=api&utm_source=b0e6829d",
-      "description": "Salary: CHF 90'000 - 105'000 per year Requirements: Erfolgreich abgeschlossenes Studium in Informatik oder Wirtschaftsinformatik Erste Erfahrung im Software Engineering in einem komplexen IT-Umfeld (mind. 1 Jahr, auch Teilzeit möglich) Leidenschaft an innovativen Technologien, Methoden und Themen wie Cloud, DevOps, Security, IaC und Container Teamplayer und gute kommunikative Fähigkeiten Professionelles Auftreten und fliessende Deutsch- und Englischkenntnisse Responsibilities: In einem 3-5-köpf…"
     },
     {
       "company": "KPMG",
@@ -1335,21 +1395,6 @@
       "posted": "2026-12-23T08:33:23Z",
       "url": "https://www.adzuna.fr/details/6018005407?utm_medium=api&utm_source=b0e6829d",
       "description": "Dans le cadre d'une mission chez l'un de nos clients, acteur innovant dans le domaine de la gestion documentaire et de l'automatisation intégrant l'intelligence artificielle, nous recherchons un profil Senior DevOps Cloud Engineer pour renforcer ses équipes techniques. Vous interviendrez sur l'évolution, la sécurisation et la fiabilisation d'une infrastructure Cloud Azure, avec un rôle central dans l'exploitation des environnements de production. Vos missions - Auditer l'infrastructure existant…"
-    },
-    {
-      "company": "Collective.work",
-      "title": "SecOps - Fin janvier 2027 - Freelance",
-      "location": "8ème Arrondissement, Paris, France",
-      "locationType": "onsite",
-      "type": "security",
-      "level": "mid",
-      "clearance": "none",
-      "visaSponsorship": "unknown",
-      "workAuthRequired": false,
-      "locationRestrictions": [],
-      "posted": "2026-12-23T05:26:57Z",
-      "url": "https://www.adzuna.fr/details/6017801272?utm_medium=api&utm_source=b0e6829d",
-      "description": "Description du poste Taux journalier (TJM): TJM: selon profil Client: un grand groupe français Contexte : tu remplaces un profil Theodo et tu intègres en régie les équipes client. Ton rôle est de porter l’activité SecOps et sécurité de plateforme sur un périmètre multi-cloud GCP et AWS, avec un fort ancrage opérationnel sur la remédiation de vulnérabilités, le traitement des demandes sécurité et le conseil d’architecture. Vous travaillez avec un outillage de premier plan notamment Wiz, les outi…"
     },
     {
       "company": "Palo Alto Networks",
@@ -1577,19 +1622,19 @@
       "description": "Silverfort is on a mission to bring identity security everywhere – to every human, machine, and AI agent, both on-prem and in the cloud. Our unique technology secures identities and access at runtime, in ways that weren’t possible before. With the broadest identity security platform in the market, trusted by more than 1,000 customers including many Fortune 100 companies, Silverfort is uniquely positioned to lead the fast-growing identity security category. Joining Silverfort means becoming part…"
     },
     {
-      "company": "FRANKSTAHL Rohr- und Stahlhandelsges. m.b.H.",
-      "title": "Real Steel. Real Code. Real Opportunities. Wir suchen Verstärkung für unser Cloud-Team. SENIOR CLOUD ENGINEER AWS / DEVOPS (M/W/D)",
-      "location": "Guntramsdorf, Mödling, Austria",
+      "company": "Eni Plenitude",
+      "title": "Expert Cyber Security Governance",
+      "location": "San Donato Milanese, Provincia di Milano, Italy",
       "locationType": "onsite",
       "type": "security",
-      "level": "senior",
+      "level": "mid",
       "clearance": "none",
       "visaSponsorship": "unknown",
       "workAuthRequired": false,
       "locationRestrictions": [],
-      "posted": "2026-12-19T18:23:51Z",
-      "url": "https://www.adzuna.at/details/6011441497?utm_medium=api&utm_source=b0e6829d",
-      "description": "Frankstahl zählt seit über 145 Jahren zu den führenden Rohr- und Stahlhandelsunternehmen Europas. Seit 2016 bieten wir unser Sortiment auch online an: Über unsere selbst entwickelte Plattform TheSteel.com bestellen Kunden und Kundinnen in 10 europäischen Ländern aus über 100.000 sofort verfügbaren Produkten. So verbinden wir bewährtes Handelsgeschäft mit digitaler Innovation: von KI-gestützten Vertriebslösungen bis hin zu STEELCOIN X, einem MiCAR-regulierten Utility Token, der Stahl digital zug…"
+      "posted": "2026-12-19T18:25:05Z",
+      "url": "https://www.adzuna.it/details/6011450438?utm_medium=api&utm_source=b0e6829d",
+      "description": "Description Come Expert Cyber Security Governance farai parte della struttura di Global Cyber Security e contribuirai all’evoluzione della postura di sicurezza aziendale. In collaborazione con le altre funzioni, supporterai la definizione delle strategie di Gruppo e la gestione dei rischi, tenendo conto dell'evoluzione del panorama delle minacce endogene ed esogene. Avrai l’opportunità di partecipare alla definizione delle strategie di Cyber Security, del piano dei rischi IT e delle relative me…"
     },
     {
       "company": "Dynatrace",
@@ -1802,51 +1847,6 @@
       "description": "This role is for one of Weekday’s clients Min Experience: 4 years Location: Bengaluru JobType: full-time We are looking for an experienced IAM Engineer (Identity and Access Management) to design, implement, manage, and optimize enterprise identity and access management solutions. The ideal candidate will have strong hands-on experience with Microsoft Entra ID (formerly Azure Active Directory), identity governance, authentication, authorization, and access management across enterprise environmen…"
     },
     {
-      "company": "Bidweb Security IT",
-      "title": "Gerente de Contas Executivo Sênior - Recife/PE",
-      "location": "Recife, Pernambuco, Brazil",
-      "locationType": "onsite",
-      "type": "security",
-      "level": "mid",
-      "clearance": "none",
-      "visaSponsorship": "unknown",
-      "workAuthRequired": false,
-      "locationRestrictions": [],
-      "posted": "2026-12-17T14:38:27Z",
-      "url": "https://www.adzuna.com.br/details/6008654366?utm_medium=api&utm_source=b0e6829d",
-      "description": "Descrição da Vaga: A Bidweb , líder no mercado em soluções de Cibersegurança estratégica, está em busca de profissionais talentosos e apaixonados por segurança digital para integrar nossa equipe. Se você deseja fazer parte de uma empresa que está na vanguarda da Cibersegurança, fornecendo proteção e confiança para clientes de diversos setores, esta é a sua oportunidade! Buscamos um(a) especialista para atuar como um consultor de confiança para os clientes, guiando-os na implementação de soluçõe…"
-    },
-    {
-      "company": "Bidweb Security IT",
-      "title": "Gerente de Contas Executivo - São Paulo/SP",
-      "location": "São Paulo, Estado de São Paulo, Brazil",
-      "locationType": "onsite",
-      "type": "security",
-      "level": "mid",
-      "clearance": "none",
-      "visaSponsorship": "unknown",
-      "workAuthRequired": false,
-      "locationRestrictions": [],
-      "posted": "2026-12-17T14:27:44Z",
-      "url": "https://www.adzuna.com.br/details/6008646403?utm_medium=api&utm_source=b0e6829d",
-      "description": "A Bidweb , líder no mercado em soluções de Cibersegurança estratégica, está em busca de profissionais talentosos e apaixonados por segurança digital para integrar nossa equipe. Se você deseja fazer parte de uma empresa que está na vanguarda da Cibersegurança, fornecendo proteção e confiança para clientes de diversos setores, esta é a sua oportunidade! Buscamos um(a) especialista para atuar como um consultor de confiança para os clientes, guiando-os na implementação de soluções de segurança digi…"
-    },
-    {
-      "company": "Banco ABC Brasil",
-      "title": "Analista de Segurança da Informação SR - Cyber Engineering",
-      "location": "São Paulo, Estado de São Paulo, Brazil",
-      "locationType": "onsite",
-      "type": "security",
-      "level": "senior",
-      "clearance": "none",
-      "visaSponsorship": "unknown",
-      "workAuthRequired": false,
-      "locationRestrictions": [],
-      "posted": "2026-12-17T14:25:37Z",
-      "url": "https://www.adzuna.com.br/details/6008643191?utm_medium=api&utm_source=b0e6829d",
-      "description": "Description No Banco ABC Brasil, a gente acredita na autenticidade de cada um. Afinal, temos nosso jeito de fazer as coisas, de se relacionar, de transformar negócios e construir um futuro sustentável, de maneira inclusiva, respeitosa e acolhedora. Porque a gente se interessa genuinamente pelas pessoas e cria relações verdadeiras, com confiança e proximidade. Se você tem paixão por desafios e busca um ambiente onde possa crescer profissionalmente, com autonomia para tocar grandes projetos e sen…"
-    },
-    {
       "company": "IDEMIA North America",
       "title": "Manager Business Development - Physical Access Control",
       "location": "US, United States",
@@ -2040,21 +2040,6 @@
       "posted": "2026-12-11T23:36:44Z",
       "url": "https://www.adzuna.com.mx/details/6000651038?utm_medium=api&utm_source=b0e6829d",
       "description": "AgileEngine is an Inc. 5000 company that creates award-winning software for Fortune 500 brands and trailblazing startups across 17 industries. We rank among the leaders in areas like application development and AI/ML, and our people-first culture has earned us multiple Best Place to Work awards. WHY JOIN US If you're looking for a place to grow, make an impact, and work with people who care, we'd love to meet you! ABOUT THE ROLE We are looking for a DevOps Engineer to build and maintain secure,…"
-    },
-    {
-      "company": "AlertMedia",
-      "title": "Security Engineer (MXC)",
-      "location": "Ciudad de México, México, Mexico",
-      "locationType": "onsite",
-      "type": "security",
-      "level": "mid",
-      "clearance": "none",
-      "visaSponsorship": "unknown",
-      "workAuthRequired": false,
-      "locationRestrictions": [],
-      "posted": "2026-12-11T10:53:57Z",
-      "url": "https://www.adzuna.com.mx/details/5999930914?utm_medium=api&utm_source=b0e6829d",
-      "description": "Do work that matters. At AlertMedia, everything we do supports our mission: To save lives and minimize loss by identifying active threats globally and facilitating timely communications when an emergency threatens personal safety and business continuity. Our core values drive us in our important mission of keeping people safe and informed: We're humans not robots Customers always come first We work better together Simplicity is our strength Our reputation is priceless Hard work pays off As one …"
     },
     {
       "company": "M&T Bank",
@@ -2372,19 +2357,19 @@
       "description": "Line of Service Assurance Industry/Sector Not Applicable Specialism Cybersecurity & Privacy Management Level Senior Associate Job Description & Summary Bist du bereit, einen Unterschied zu machen? PwC Österreich ist mit rund 1500 Mitarbeitenden an 6 Standorten eines der größten Prüfungs- und Beratungsunternehmen des Landes. Wir entwickeln nicht nur deine Fähigkeiten - wir fördern dich, um dein volles Potenzial zu entfalten. Von der Arbeit an den neuesten Technologien bis zur Zusammenarbeit mit …"
     },
     {
-      "company": "NCS Australia",
-      "title": "Senior CIAM Technical Delivery Lead (Ping Identity)",
-      "location": "Sydney, Sydney Region, Australia",
+      "company": "Porsche Holding",
+      "title": "Active Directory & Entra ID System Engineer (w/m/d)",
+      "location": "Österreich, Austria",
       "locationType": "onsite",
-      "type": "iam",
-      "level": "senior",
+      "type": "security",
+      "level": "lead",
       "clearance": "none",
       "visaSponsorship": "unknown",
       "workAuthRequired": false,
       "locationRestrictions": [],
-      "posted": "2026-10-08T12:42:39Z",
-      "url": "https://www.adzuna.com.au/details/5917979291?utm_medium=api&utm_source=b0e6829d",
-      "description": "Company Description Make extraordinary happen At NCS Australia, we’re the challenger alternative in technology services and consulting. With more than 47 years of Australian heritage, we partner with governments and leading organisations to solve complex challenges, embrace new opportunities and deliver outcomes that make a real difference. Our people bring together expertise across technology, consulting, delivery, operations, sales and corporate functions. We work collaboratively, challenge t…"
+      "posted": "2026-09-22T07:18:16Z",
+      "url": "https://www.adzuna.at/details/5893604374?utm_medium=api&utm_source=b0e6829d",
+      "description": "Active Directory & Entra ID System Engineer (w/m/d) DigiLab Porsche Informatik GmbH Salzburg Vollzeit Nach Vereinbarung Wir möchten die Welt bewegen Mit 150 Business Services in 30 Ländern auf vier Kontinenten ist die Porsche Informatik international aufgestellt. Über 900 Spezialist:innen treiben gemeinsam die Digitalisierung des Automobilhandels voran. Wir verbinden jahrzehntelanges Know-how in IT und Autohandel mit einer ganzheitlichen Vision für die digitale Transformation, die unsere Branch…"
     },
     {
       "company": "Ensign InfoSecurity",
@@ -2417,6 +2402,21 @@
       "description": "About Us: Marriott International Inc., headquartered in Bethesda, Maryland, USA, was founded in May 1927 by J. Willard Marriott and Alice S. Marriott with a modest nine-seat A&W root beer stand. Guided by the family's leadership and core principles, Marriott International today has grown into a global hospitality giant, operating approximately 10,000 properties and over 30 leading brands in more than 140 countries and territories From such humble beginnings to becoming the worlds largest hotel …"
     },
     {
+      "company": "Unknown Company",
+      "title": "Lead Expert Identity and Accessmanagement (m/w/d)",
+      "location": "Wien, Österreich, Austria",
+      "locationType": "onsite",
+      "type": "iam",
+      "level": "lead",
+      "clearance": "none",
+      "visaSponsorship": "unknown",
+      "workAuthRequired": false,
+      "locationRestrictions": [],
+      "posted": "2026-08-20T07:40:37Z",
+      "url": "https://www.adzuna.at/details/5849315819?utm_medium=api&utm_source=b0e6829d",
+      "description": "Verantwortung für die technische Weiterentwicklung und Delivery des IAM-Portfolios Weiterentwicklung von Lösungen in den Bereichen MFA, Access Management und PAM Beobachtung des Marktes und Bewertung neuer Technologien und Lösungen Technische Betreuung und Steuerung von Hersteller- und Technologiepartnern Unterstützung bei der Weiterentwicklung von Business- und Sales-Strategien Technische Beratung von Kunden und internen Stakeholdern Mitgestaltung von IAM-Architekturen und Security-Lösungen Me…"
+    },
+    {
       "company": "Rubrik",
       "title": "Senior Product Manager-Identity Resilience",
       "location": "Bangalore, Karnataka, India",
@@ -2430,6 +2430,21 @@
       "posted": "2026-06-29T10:32:09Z",
       "url": "https://www.adzuna.in/details/5780830587?utm_medium=api&utm_source=b0e6829d",
       "description": "Senior Product Manager, Identity Resilience Location: Bangalore About the Team The Identity Resilience team is Rubrik's fastest-growing business line, laser-focused on solving the most critical identity security challenges facing enterprises today. We operate as an entrepreneurial, \"0-to-1\" portfolio within Rubrik. As a product organization, we empower PMs to be central leaders who own the entire lifecycle - from board-level strategic vision to deep technical execution. On this team, you won't …"
+    },
+    {
+      "company": "Bitpanda",
+      "title": "Senior Cyber Security Engineer, Elastic (Security Operations)",
+      "location": "Wien, Österreich, Austria",
+      "locationType": "onsite",
+      "type": "security",
+      "level": "senior",
+      "clearance": "none",
+      "visaSponsorship": "unknown",
+      "workAuthRequired": false,
+      "locationRestrictions": [],
+      "posted": "2026-06-21T00:42:05Z",
+      "url": "https://www.adzuna.at/details/5771143650?utm_medium=api&utm_source=b0e6829d",
+      "description": "Who we are We simplify wealth creation. Founded in 2014 in Vienna, Austria by Eric Demuth, Paul Klanschek and Christian Trummer, we’re here to help people trust themselves enough to build their financial freedom — for now and the future. Our user-friendly, trade-everything platform empowers both first-time investors and seasoned experts to invest in the cryptocurrencies, crypto indices, stocks*, precious metals and commodities* they want — with any sized budget, 24/7. Our global team works acro…"
     },
     {
       "company": "Lissi",
